@@ -1,8 +1,8 @@
 # Issue tracker: GitHub
 
-Issues and PRDs for this repo live as GitHub issues, worked through the `gh`
-CLI. **This file is the label vocabulary's only home**; `AGENTS.md` §2 routes
-here rather than restating it.
+Issues and PRDs for this repo live as GitHub issues. **This file is
+the label vocabulary's only home**; `AGENTS.md` §2 routes here rather than
+restating it.
 
 ## The labels
 
@@ -40,20 +40,8 @@ document mentioned them. If you add a label, add its row.
 
 ## Conventions
 
-Most of `gh` needs no notes here. These three are the ones worth carrying:
-
-- **Reading an issue** means reading its thread: `gh issue view <number> --comments`.
-  A ticket's real specification usually lives in the comments, not the body.
-- **Multi-line bodies go through a heredoc**, not an escaped `--body` string.
-- **Listing with full context** in one shot:
-
-  ```sh
-  gh issue list --state open \
-    --json number,title,body,labels,comments \
-    --jq '[.[] | {number, title, body, labels: [.labels[].name], comments: [.comments[].body]}]'
-  ```
-
-  Add `--label` / `--state` filters as needed.
+**Reading an issue means reading its thread.** A ticket's real specification
+usually lives in the comments, not the body.
 
 When a skill says "publish to the issue tracker", create a GitHub issue. When it
-says "fetch the relevant ticket", run the `view` command above.
+says "fetch the relevant ticket", read the issue with its comments and labels.

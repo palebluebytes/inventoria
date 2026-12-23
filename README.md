@@ -123,7 +123,7 @@ The repository uses **Nix flakes** for a reproducible environment and **pnpm** f
 node modules. Never use `npm`, `yarn`, or `bun`.
 
 ```bash
-nix develop      # dev shell: node, pnpm, sqlite, gh, playwright (chromium only)
+nix develop      # dev shell: node, pnpm, sqlite, playwright (chromium only)
 pnpm install
 pnpm dev         # vite dev server on :5173
 ```
@@ -163,7 +163,7 @@ held up by a slow browser run.
 | How food search works, and every food it discards | [docs/food-search.html](docs/food-search.html)                                       |
 | Rules for AI agents working here                  | [AGENTS.md](AGENTS.md)                                                               |
 
-Work is tracked as GitHub issues via the `gh` CLI. Superseded planning documents are
+Work is tracked as GitHub issues. Superseded planning documents are
 kept under [docs/history/](docs/history/).
 
 [docs/food-search.html](docs/food-search.html) is generated rather than written, by
