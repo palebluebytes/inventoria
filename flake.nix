@@ -109,7 +109,6 @@
               coreTooling
               ++ (with pkgs; [
                 sqlite # CLI, for inspecting a ledger by hand
-                gh # GitHub CLI (issue tracker operations)
 
                 # Language servers (LSPs) for the project stack
                 svelte-language-server # Svelte components
@@ -141,8 +140,8 @@
             '';
           };
 
-          # `nix develop .#ci` — core tooling only. No language servers, no
-          # `gh`, no sqlite CLI: no workflow invokes them, and every one of them
+          # `nix develop .#ci` — core tooling only. No language servers and
+          # no sqlite CLI: no workflow invokes them, and every one of them
           # would be fetched, cached, and restored on every push. No banner
           # either, so the logs carry test output rather than version numbers.
           devShells.ci = pkgs.mkShell {
